@@ -2,7 +2,7 @@ import random
 
 def deal_cards():
     cards = [11,2,3,4,5,6,7,8,9,10,10,10,10]
-    return random.choice(cards)
+    return random.choice(cards)  
 
 
 def calculate_score(cards):
@@ -32,7 +32,7 @@ def compare(user_score, computer_score):
     elif user_score > computer_score:
         return "You win 🙂"
     else:
-        return "You lose 😤"
+        return "You lose "
 
 
 def play_game():
@@ -78,3 +78,4 @@ def play_game():
 while input("Do you want to play a game of Blackjack? Type 'y' or 'n': ").lower() == "y":
     print("\n" * 20)
     play_game()
+
